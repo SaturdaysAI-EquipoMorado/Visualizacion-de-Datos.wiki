@@ -41,9 +41,9 @@ Con las gráficas e indicadores definidos, un diseño sencillo y controles míni
 ![main](https://latcovmmunity.com/images/ss1.png)
 El dashboard desarrollado se encuentra disponible en la siguiente liga https://latcovmmunity.com *  <br>
 
-_la sección correspondiente a QuickSight podría no estar disponible ya que se requiere un servidor de aplicaciones para generar una URL dinámica (válida por un periodo de 5min), y el hosting actual del proyecto, S3 (AWS) es estático. Para embeberlo se usaron una serie de acondicionamientos especiales, workarounds y tareas manuales por evento como: https, caching CDN, Roles AWS, políticas AWS, generar manualmente URL dinámico expirable (para simular el app server), etc.  _
+_la sección correspondiente a QuickSight podría no estar disponible ya que se requiere un servidor de aplicaciones para generar una URL dinámica (válida por un periodo de 5min), y el hosting actual del proyecto, S3 (AWS) es estático. Para embeberlo se usaron una serie de acondicionamientos especiales, workarounds y tareas manuales por evento como: https, caching CDN, Roles AWS, políticas AWS, generar manualmente URL dinámico expirable (para simular el app server), etc._
 
-
+<br>
 Algunos screenshots: 
 1) Dashboard Tableau
 ![Dashboard Tableau](https://latcovmmunity.com/images/ss2.png)
