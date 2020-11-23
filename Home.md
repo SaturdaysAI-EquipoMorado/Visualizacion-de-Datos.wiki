@@ -47,3 +47,4 @@ _la sección correspondiente a QuickSight podría no estar disponible ya que se 
 Algunos screenshots: 
 1) Dashboard Tableau
 ![Dashboard Tableau](https://latcovmmunity.com/images/ss2.png)
+![Dashboard Tableau](https://latcovmmunity.com/images/ss2.png)
