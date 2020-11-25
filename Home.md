@@ -47,3 +47,13 @@ _la sección correspondiente a QuickSight podría no estar disponible ya que se 
 Algunos screenshots: 
 1) Dashboard Tableau
 ![Dashboard Tableau](https://latcovmmunity.com/images/ss2.png)
+2) Dashboard QuickSight
+* Público General
+![Dashboard Tableau](https://latcovmmunity.com/images/ss3.png)
+![Dashboard Tableau](https://latcovmmunity.com/images/ss4.png)
+![Dashboard Tableau](https://latcovmmunity.com/images/ss5.png)
+![Dashboard Tableau](https://latcovmmunity.com/images/ss6.png)
+* Público Especializado
+![Dashboard Tableau](https://latcovmmunity.com/images/ss7.png)
+![Dashboard Tableau](https://latcovmmunity.com/images/ss8.png)
+![Dashboard Tableau](https://latcovmmunity.com/images/ss9.png)
